@@ -2,13 +2,13 @@
 
 ## Overview
 
-This repository serves as a centralized collection of Power BI dashboards, interactive reports, and business intelligence solutions developed across various data analytics projects.
+- This repository serves as a centralized collection of Power BI dashboards, interactive reports, and business intelligence solutions developed across various data analytics projects.
 
-It focuses on transforming raw and processed data into meaningful, interactive, and visually structured dashboards that communicate business performance, trends, patterns, and key insights.
+- It focuses on transforming raw and processed data into meaningful, interactive, and visually structured dashboards that communicate business performance, trends, patterns, and key insights.
 
-The primary objective of this repository is to demonstrate my proficiency in Microsoft Power BI, data modeling, DAX, Power Query, dashboard development, data visualization, and business intelligence reporting.
+- The primary objective of this repository is to demonstrate my proficiency in Microsoft Power BI, data modeling, DAX, Power Query, dashboard development, data visualization, and business intelligence reporting.
 
-While each complete data analytics project is maintained in its respective individual GitHub repository, this repository specifically consolidates the Power BI components of those projects, allowing users to explore my dashboard development and business intelligence capabilities in one place.
+- While each complete data analytics project is maintained in its respective individual GitHub repository, this repository specifically consolidates the Power BI components of those projects, allowing users to explore my dashboard development and business intelligence capabilities in one place.
 
 ## Objectives
 
@@ -133,7 +133,8 @@ While each complete data analytics project is maintained in its respective indiv
 
 ## Repository Organization
 
-The repository is organized by individual projects. Each project contains its corresponding Power BI files and supporting dashboard resources, where applicable.
+- The repository is organized by individual projects.
+- Each project contains its corresponding Power BI files and supporting dashboard resources, where applicable.
 
 These may include:
 
@@ -194,17 +195,17 @@ The dashboards included in this repository cover various industries and business
 4. Open the file using Microsoft Power BI Desktop.
 5. Interact with the available filters, slicers, visualizations, and report pages.
 
-Some reports may require updating their original data source paths before refreshing the data.
+- Some reports may require updating their original data source paths before refreshing the data.
 
 ## Relationship with Individual Project Repositories
 
-This repository specifically focuses on the Power BI components of my data analytics projects.
+- This repository specifically focuses on the Power BI components of my data analytics projects.
 
-Many of these dashboards are developed as part of larger end-to-end projects involving SQL-based analysis, Python-based exploratory data analysis, and data preparation.
+- Many of these dashboards are developed as part of larger end-to-end projects involving SQL-based analysis, Python-based exploratory data analysis, and data preparation.
 
-The individual project repositories contain the complete analytical workflow, which may include datasets, SQL scripts, Python notebooks, Power BI dashboards, detailed documentation, key findings, and business recommendations.
+- The individual project repositories contain the complete analytical workflow, which may include datasets, SQL scripts, Python notebooks, Power BI dashboards, detailed documentation, key findings, and business recommendations.
 
-Explore my complete data analytics portfolio:
+- Explore my complete data analytics portfolio:
 
 [Data Analytics Portfolio](https://github.com/DivyaBasantray/Data-Analytics-Portfolio)
 
@@ -225,7 +226,7 @@ Explore my complete data analytics portfolio:
 
 ## Repository Status
 
-This repository is continuously updated as I develop new dashboards, complete additional data analytics projects, explore advanced Power BI features, and strengthen my business intelligence and reporting capabilities.
+- This repository is continuously updated as I develop new dashboards, complete additional data analytics projects, explore advanced Power BI features, and strengthen my business intelligence and reporting capabilities.
 
 ## Author
 
